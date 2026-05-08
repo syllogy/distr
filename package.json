@@ -67,7 +67,7 @@
     "autoprefixer": "^10.4.20",
     "jasmine-core": "~6.0.0",
     "jsdom": "^28.0.0",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.10",
     "prettier": "^3.3.3",
     "prettier-plugin-organize-imports": "^4.3.0",
     "tailwindcss": "^4.0.0",
